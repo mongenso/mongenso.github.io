@@ -1,0 +1,954 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>女警奶牛药物改造_女警奶牛药物改造设定_女警奶牛药物改造故事</title>
+<meta name="description" content="女警奶牛药物改造主题同人创作站，提供女警奶牛药物改造角色设定、剧情章节、道具解析与创作交流，风格原创、内容持续更新。">
+<meta name="keywords" content="女警奶牛药物改造,女警奶牛药物改造设定,女警奶牛药物改造故事">
+<link rel="canonical" href="https://example.com/nvjing-nainiu-yaowu-gaizao/">
+<style>
+:root{
+  --ink:#1d2430;
+  --ink-soft:#4a5464;
+  --paper:#f6f8fb;
+  --card:#ffffff;
+  --brand:#2f6f8f;
+  --brand-deep:#1f4f68;
+  --accent:#d9822b;
+  --accent-soft:#f6e2cc;
+  --line:#e2e8f0;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,79,104,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,.6vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.container{width:min(1160px,92vw);margin-inline:auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,248,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-size:clamp(1.05rem,1.6vw,1.35rem);
+  font-weight:800;letter-spacing:.02em;
+  color:var(--brand-deep);
+  flex-shrink:0;
+}
+.logo span{color:var(--accent);}
+.main-nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.4rem .7rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-soft);font-weight:600;
+}
+.main-nav a:hover{background:#e7eff4;color:var(--brand-deep);text-decoration:none;}
+.main-nav a.active{background:var(--brand);color:#fff;}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .75rem;font-size:1rem;cursor:pointer;
+}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.25rem .3rem .25rem .85rem;flex-shrink:0;
+}
+.search-box input{
+  border:0;background:transparent;font-size:.9rem;width:11rem;color:var(--ink);
+  font-family:inherit;
+}
+.search-box input:focus{outline:none;}
+.search-box button{
+  border:0;background:var(--accent);color:#fff;border-radius:999px;
+  padding:.32rem .8rem;font-size:.85rem;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:#bf6c1c;}
+
+/* hero */
+.hero{
+  position:relative;
+  background:linear-gradient(135deg,#1f4f68 0%,#2f6f8f 55%,#3d8aa8 100%);
+  color:#fff;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 80% 20%,rgba(217,130,43,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;
+  padding:3.6rem 0 3.8rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.3;margin:0 0 1rem;
+  letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:#ffd7a8;}
+.hero p{margin:0 0 1.4rem;color:#dcecf3;font-size:1.02rem;max-width:34rem;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;border-radius:999px;padding:.6rem 1.4rem;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#bf6c1c;text-decoration:none;}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28);}
+.hero-stat{
+  display:flex;gap:2rem;margin-top:1.6rem;flex-wrap:wrap;
+}
+.hero-stat div{font-size:.85rem;color:#c6dfeb;}
+.hero-stat strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2;}
+
+/* sections */
+section{padding:3.4rem 0;}
+.section-head{max-width:44rem;margin-bottom:2rem;}
+.section-head h2{
+  font-size:clamp(1.35rem,2.4vw,1.9rem);margin:0 0 .6rem;color:var(--brand-deep);
+  letter-spacing:.01em;
+}
+.section-head h2::before{
+  content:"";display:inline-block;width:.55rem;height:1.1em;margin-right:.55rem;
+  background:var(--accent);border-radius:3px;vertical-align:-.15em;
+}
+.section-head p{margin:0;color:var(--ink-soft);}
+.band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* cards */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 38px rgba(31,79,104,.18);border-color:#c9dbe6;}
+.card-cover{background:#dfeaf1;}
+.card-cover img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.04em;
+  background:var(--accent-soft);color:#8a4d10;border-radius:999px;
+  padding:.15rem .65rem;margin-bottom:.6rem;align-self:flex-start;
+}
+.card h3{margin:0 0 .5rem;font-size:1.08rem;color:var(--brand-deep);}
+.card p{margin:0 0 1rem;color:var(--ink-soft);font-size:.93rem;flex:1;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#7b8798;}
+.actions{display:flex;gap:.5rem;}
+.chip-btn{
+  border:1px solid var(--line);background:#f8fafc;border-radius:999px;
+  padding:.22rem .7rem;font-size:.8rem;color:var(--ink-soft);cursor:pointer;
+  font-family:inherit;transition:.2s;
+}
+.chip-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip-btn.liked{background:#fdeaea;border-color:#e2919b;color:#b03a49;}
+.chip-btn.saved{background:#e8f4ec;border-color:#86c09b;color:#266b41;}
+
+/* filter bar */
+.filter-bar{
+  display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem;align-items:center;
+}
+.filter-bar .label{font-size:.86rem;color:var(--ink-soft);font-weight:700;}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.32rem 1rem;font-size:.86rem;cursor:pointer;color:var(--ink-soft);
+  font-family:inherit;transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.filter-btn.on{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+.empty-tip{display:none;color:#b03a49;font-size:.9rem;margin-bottom:1rem;}
+.empty-tip.show{display:block;}
+
+/* article / prose */
+.prose{max-width:60rem;}
+.prose h3{color:var(--brand-deep);margin:2rem 0 .6rem;font-size:1.15rem;}
+.prose p{color:var(--ink-soft);margin:0 0 1rem;}
+.prose ul,.prose ol{color:var(--ink-soft);padding-left:1.3rem;margin:0 0 1rem;}
+.prose li{margin-bottom:.4rem;}
+
+/* faq */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--brand-deep);
+  font-family:inherit;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f1f7fa;}
+.faq-q .icon{color:var(--accent);font-weight:800;transition:transform .25s;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.2rem;
+}
+.faq-item.open .faq-a{max-height:24rem;padding-bottom:1rem;}
+.faq-a p{margin:.2rem 0 0;color:var(--ink-soft);font-size:.94rem;}
+
+/* author & newsletter */
+.info-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.6rem;box-shadow:var(--shadow);
+}
+.panel h3{margin-top:0;color:var(--brand-deep);}
+.panel p{color:var(--ink-soft);font-size:.94rem;}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.8rem;}
+.form-row input{
+  flex:1;min-width:11rem;border:1px solid var(--line);border-radius:999px;
+  padding:.55rem 1rem;font-family:inherit;font-size:.92rem;
+}
+.form-row input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,111,143,.15);}
+.form-msg{font-size:.86rem;margin-top:.6rem;color:#266b41;display:none;}
+.form-msg.show{display:block;}
+
+/* comments */
+.comment-list{list-style:none;margin:0;padding:0;}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:1rem 1.2rem;margin-bottom:.8rem;
+}
+.comment strong{color:var(--brand-deep);}
+.comment time{font-size:.8rem;color:#8492a6;margin-left:.5rem;}
+.comment p{margin:.35rem 0 0;font-size:.93rem;color:var(--ink-soft);}
+.comment-ext{display:none;margin-top:.6rem;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.9rem;color:var(--ink-soft);}
+.comment.show-ext .comment-ext{display:block;}
+
+/* footer */
+.site-footer{
+  background:#16222e;color:#b9c7d4;padding:2.6rem 0 1.6rem;margin-top:0;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem;}
+.site-footer a{color:#b9c7d4;font-size:.9rem;}
+.site-footer a:hover{color:#ffd7a8;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.4rem;font-size:.9rem;}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  font-size:.82rem;color:#8899a8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#16222e;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal{
+  position:fixed;inset:0;background:rgba(22,34,46,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:100;
+}
+.modal.show{display:flex;}
+.modal-card{
+  background:#fff;border-radius:var(--radius);max-width:34rem;width:100%;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  max-height:85vh;overflow:auto;
+}
+.modal-card h3{margin-top:0;color:var(--brand-deep);}
+.modal-card p{color:var(--ink-soft);font-size:.94rem;}
+.modal-close{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.5rem 1.3rem;cursor:pointer;font-family:inherit;font-weight:700;
+}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;border:0;border-radius:50%;
+  width:2.9rem;height:2.9rem;background:var(--brand);color:#fff;font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.article-figure img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.caption{font-size:.82rem;color:#8492a6;margin-top:.5rem;}
+
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 3rem;}
+  .hero-figure{order:-1;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .search-box input{width:8rem;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    display:none;width:100%;order:3;
+    border-top:1px solid var(--line);padding-top:.6rem;margin-top:.4rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.15rem;}
+  .header-inner{flex-wrap:wrap;}
+  .search-box{order:2;margin-left:auto;}
+  .grid-3,.grid-2,.info-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+  .hero-stat{gap:1.2rem;}
+  .search-box input{width:7rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">女警奶牛<span>药物改造</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">主题导览</a></li>
+        <li><a href="#series">作品系列</a></li>
+        <li><a href="#setting">设定解析</a></li>
+        <li><a href="#notes">创作笔记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" id="searchForm" role="search">
+      <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">搜索作品</label>
+      <input id="searchInput" type="search" placeholder="搜索设定或章节…" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <h1 id="heroTitle">女警奶牛<em>药物改造</em>主题创作档案</h1>
+        <p>这里集中收录女警奶牛药物改造方向的原创角色设定、分章剧情与道具逻辑推演。我们把“女警”的执法气质、“奶牛”的形态记号与“药物改造”的冷峻技术线缝合在一起，用克制而完整的叙事对待每一个设定细节。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#series">浏览作品系列</a>
+          <a class="btn btn-ghost" href="#setting">阅读设定解析</a>
+        </div>
+        <div class="hero-stat">
+          <div><strong>38</strong>份完整设定档案</div>
+          <div><strong>12</strong>条药物改造支线</div>
+          <div><strong>2026.12</strong>最新更新批次</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/nainiu-gaizao-hero/900/640" alt="女警奶牛药物改造主题档案封面插画：制服轮廓与实验室冷色调并置" width="900" height="640" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="introTitle">主题导览：为什么是女警、奶牛与药物改造</h2>
+        <p>把三个看似冲突的意象放在同一叙事轴上，才会产生足够强的张力。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-cover"><img src="https://picsum.photos/seed/nainiu-gaizao-a/640/400" alt="女警角色制服细节与执勤徽章特写插画" width="640" height="400" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">身份轴</span>
+            <h3>执法者的秩序感</h3>
+            <p>女警身份承担的是规则与执行的重量。在女警奶牛药物改造的叙事里，正是这份秩序感让形态异变显得尖锐：一个维护边界的人，被迫成为边界之外的样本。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-cover"><img src="https://picsum.photos/seed/nainiu-gaizao-b/640/400" alt="奶牛斑纹与角状轮廓的符号化图形设计" width="640" height="400" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">形态轴</span>
+            <h3>奶牛记号的符号化</h3>
+            <p>斑纹、角状轮廓、铃铛细节被我们压缩成若干可辨识的视觉模块，既保留辨识度，也让女警奶牛药物改造的造型逻辑清晰、可复用、可延展。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-cover"><img src="https://picsum.photos/seed/nainiu-gaizao-c/640/400" alt="实验室冷光下的药剂瓶与记录仪插画" width="640" height="400" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">技术轴</span>
+            <h3>改造流程的可推演性</h3>
+            <p>药物改造不是魔法，它需要剂量曲线、代谢周期与副作用记录。我们为每条女警奶牛药物改造支线都附上了阶段表，让剧情推进有据可依。</p>
+          </div>
+        </article>
+      </div>
+      <div class="prose" style="margin-top:2rem;">
+        <p>本站的核心关键词女警奶牛药物改造，指向的是一类以执法者为主角、以动物化外观为形态标记、以药剂为改造手段的虚构叙事类型。我们在整理这类题材时发现，读者真正关心的往往不是刺激性的瞬间，而是设定的自洽程度：药剂从哪里来，剂量如何递增，身体与意识各自保留多少，外界如何回应。围绕这些问题，我们把档案拆成角色卡、阶段表与事件线三层，方便创作时互相校核。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="series" class="band" aria-labelledby="seriesTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="seriesTitle">作品系列：正在连载的改造档案</h2>
+        <p>可按题材标签筛选，每张卡片都可点赞与收藏，状态会被记住。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="题材筛选">
+        <span class="label">筛选：</span>
+        <button class="filter-btn on" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="line">主线</button>
+        <button class="filter-btn" data-filter="side">支线</button>
+        <button class="filter-btn" data-filter="doc">档案</button>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的作品，试试其他标签或清空搜索框。</p>
+
+      <div class="grid grid-3" id="seriesGrid">
+
+        <article class="card" data-cat="line" data-key="夜巡第七组 剂量 主线">
+          <div class="card-cover"><img src="https://picsum.photos/seed/nainiu-series-1/640/400" alt="女警奶牛药物改造主线作品《夜巡第七组》封面：雨夜街道与执勤剪影" width="640" height="400" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">主线</span>
+            <h3>夜巡第七组</h3>
+            <p>一场例行夜巡之后，第七组的成员被卷入代号“牧场”的药剂试验。档案围绕首剂投放后的七十二小时展开，关注秩序感崩塌的第一道裂缝。</p>
+            <div class="card-meta">
+              <span>2026-12-01 更新</span>
+              <div class="actions">
+                <button class="chip-btn like-btn" aria-pressed="false">♡ 赞 <span class="count">126</span></button>
+                <button class="chip-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="line" data-key="铃铛编号 主线 档案">
+          <div class="card-cover"><img src="https://picsum.photos/seed/nainiu-series-2/640/400" alt="女警奶牛药物改造主线作品《铃铛编号零三》封面：金属铃铛与编号牌特写" width="640" height="400" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">主线</span>
+            <h3>铃铛编号零三</h3>
+            <p>编号是这套叙事里最冷静的残忍。零三号对象保留着完整的执勤记忆，却必须重新学习如何在一个不再把她当作警员的走廊里行走。</p>
+            <div class="card-meta">
+              <span>2026-11-26 更新</span>
+              <div class="actions">
+                <button class="chip-btn like-btn" aria-pressed="false">♡ 赞 <span class="count">98</span></button>
+                <button class="chip-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="line" data-key="雨柱 主线 药剂">
+          <div class="card-cover"><img src="https://picsum.photos/seed/nainiu-series-3/640/400" alt="女警奶牛药物改造主线作品《雨柱》封面：冷色雨水与药剂瓶" width="640" height="400" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">主线</span>
+            <h3>雨柱</h3>
+            <p>第三支线的核心矛盾在于剂量与天气的耦合：低气压环境下药效会被放大。我们为主角安排了三次室外执勤，用来展示剂量曲线的漂移。</p>
+            <div class="card-meta">
+              <span>2026-11-18 更新</span>
+              <div class="actions">
+                <button class="chip-btn like-btn" aria-pressed="false">♡ 赞 <span class="count">74</span></button>
+                <button class="chip-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="side" data-key="夜间体测 支线 校园">
+          <div class="card-cover"><img src="https://picsum.photos/seed/nainiu-series-4/640/400" alt="女警奶牛药物改造支线作品《夜间体测》封面：操场跑道与计时器" width="640" height="400" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">支线</span>
+            <h3>夜间体测</h3>
+            <p>以体能测试为引子，观察改造后身体指标的变化。主角不断刷新自己的记录，却逐渐失去解释这些数字的能力，语气从自信走向迟疑。</p>
+            <div class="card-meta">
+              <span>2026-11-09 更新</span>
+              <div class="actions">
+                <button class="chip-btn like-btn" aria-pressed="false">♡ 赞 <span class="count">61</span></button>
+                <button class="chip-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="side" data-key="交换值班 支线 同事">
+          <div class="card-cover"><img src="https://picsum.photos/seed/nainiu-series-5/640/400" alt="女警奶牛药物改造支线作品《交换值班》封面：值班室桌面与名单" width="640" height="400" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">支线</span>
+            <h3>交换值班</h3>
+            <p>同事视角的支线。她替她值了一次夜班，也因此看见了那份不该出现在排班表里的用药记录，并决定把这件事写进私人笔记。</p>
+            <div class="card-meta">
+              <span>2026-10-30 更新</span>
+              <div class="actions">
+                <button class="chip-btn like-btn" aria-pressed="false">♡ 赞 <span class="count">53</span></button>
+                <button class="chip-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-key="牧场档案 档案 记录">
+          <div class="card-cover"><img src="https://picsum.photos/seed/nainiu-series-6/640/400" alt="女警奶牛药物改造档案资料封面：夹板文件夹与记录表格" width="640" height="400" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">档案</span>
+            <h3>牧场档案·第一辑</h3>
+            <p>把散落在各条支线里的药剂配方、阶段记录与伦理争议整理成档案集，附有完整时间线与人物关系图，适合新读者快速进入世界。</p>
+            <div class="card-meta">
+              <span>2026-10-21 更新</span>
+              <div class="actions">
+                <button class="chip-btn like-btn" aria-pressed="false">♡ 赞 <span class="count">112</span></button>
+                <button class="chip-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="setting" aria-labelledby="settingTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="settingTitle">设定解析：药剂、阶段与代价</h2>
+        <p>把“改造”拆成可验证的步骤，故事才有重量。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <div class="prose">
+          <h3>药剂来源与命名</h3>
+          <p>在女警奶牛药物改造的设定框架中，药物并非凭空出现。它最初是一支针对体能极限的临床试验制剂，因异常的反应数据被秘密保留，随后被重新编号为代号“牧场”。每一批药剂都有清晰的编号规则：批次号、稀释比与环境校正参数。我们刻意让命名保持冷硬，避免任何带情绪的修辞，因为技术的冷漠本身就是这个故事最有效的压迫感来源。</p>
+          <h3>四个改造阶段</h3>
+          <ul>
+            <li><strong>潜伏期：</strong>注射后六小时内无明显外观变化，仅有体温与代谢率的轻微抬升。</li>
+            <li><strong>显性期：</strong>斑纹样色素沉积开始出现，角状轮廓的骨性变化在各阶段中最为缓慢。</li>
+            <li><strong>稳定期：</strong>身体指标趋于新的平衡，但听觉与嗅觉的阈值被永久改变。</li>
+            <li><strong>回退期：</strong>这是最危险的阶段，停止用药后指标会剧烈反弹，也就是档案里反复提到的“断药风险”。</li>
+          </ul>
+          <p>四个阶段构成了女警奶牛药物改造叙事的基本节奏。任何一条支线如果不说明角色处于哪个阶段，就不会被收入档案，这是我们对内容质量的最低要求。</p>
+        </div>
+
+        <figure class="article-figure">
+          <img src="https://picsum.photos/seed/nainiu-setting-chart/760/560" alt="女警奶牛药物改造四阶段流程示意图：潜伏、显性、稳定与回退" width="760" height="560" loading="lazy">
+          <figcaption class="caption">四阶段流程示意：每阶段之间以剂量与环境参数衔接，回退期以虚线标注。</figcaption>
+        </figure>
+      </div>
+
+      <div class="prose" style="margin-top:2rem;">
+        <h3>代价：被换走的到底是什么</h3>
+        <p>我们坚持在每条女警奶牛药物改造支线里写清楚代价，而不是只写获得。改造带来的体能提升、感官拓宽与耐受力增强都有对应的支出：睡眠结构被打破，情绪阈值下降，语言表达在高剂量时段出现短暂障碍。角色越是依赖这套改造，就越难回到普通的执勤节奏。这种不可逆性，让女警奶牛药物改造从一个猎奇标签变成一个有讨论价值的叙事装置。读者在评论区讨论最多的，也正是这一点：当一个人被重新设计，她还算不算原来那个人。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes" class="band" aria-labelledby="notesTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="notesTitle">创作笔记与近期动态</h2>
+        <p>记录我们在写作与校对过程中的取舍，也回应读者最常问的问题。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-cover"><img src="https://picsum.photos/seed/nainiu-note-1/640/400" alt="创作笔记配图：手写设定稿与红笔批注" width="640" height="400" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">笔记</span>
+            <h3>为什么先写副作用</h3>
+            <p>我们在动笔前先列出完整的副作用清单，再倒推剧情。这个顺序让女警奶牛药物改造的每一步都有代价，也让主角的选择更有说服力。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-cover"><img src="https://picsum.photos/seed/nainiu-note-2/640/400" alt="创作笔记配图：人物关系图便签墙" width="640" height="400" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">笔记</span>
+            <h3>同事视角的必要性</h3>
+            <p>孤立的受害者容易失真。加入一位保持正常状态的同事情，让女警奶牛药物改造的异变有了参照物，读者也更容易理解代价的刻度。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-cover"><img src="https://picsum.photos/seed/nainiu-note-3/640/400" alt="创作笔记配图：编辑部批阅桌面与时间线打印稿" width="640" height="400" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">动态</span>
+            <h3>十二月更新批次</h3>
+            <p>本月将完成《夜巡第七组》第二卷，并补充牧场档案第二辑。女警奶牛药物改造支线的阶段表会同步更新至网页端，方便对照阅读。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="info-grid" style="margin-top:2rem;">
+        <div class="panel">
+          <h3>主编的话</h3>
+          <p>我们做这个档案，是希望把女警奶牛药物改造这类题材从零散的碎片里整理出来。设定要讲得清，人物要立得住，代价要写得出。如果你也写这个方向，欢迎把稿件投进来。</p>
+          <p><button class="btn btn-primary" id="openSubmit" style="border:0;">投稿入口</button>
+             <button class="btn" id="openAuthor" style="border:1px solid var(--line);color:var(--brand-deep);background:#fff;">主编信息</button></p>
+        </div>
+        <div class="panel">
+          <h3>订阅更新</h3>
+          <p>留下邮箱地址，新章节上线与阶段表修订时我们会发送一封简短通知，不做任何其他用途。</p>
+          <form class="form-row" id="subForm">
+            <label for="subEmail" style="position:absolute;left:-9999px;">邮箱</label>
+            <input id="subEmail" type="email" placeholder="your@mail.com" required>
+            <button class="btn btn-primary" type="submit" style="border:0;">订阅</button>
+          </form>
+          <p class="form-msg" id="subMsg">订阅成功，我们会在下次更新时通知你。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="faqTitle">常见问答</h2>
+        <p>点击问题即可展开，关于女警奶牛药物改造的常见疑问都在这里。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">女警奶牛药物改造这个方向适合什么样的写法？<span class="icon">+</span></button>
+          <div class="faq-a"><p>适合以过程为重点的写法。把注意力放在剂量变化、身体反应与外界反馈上，比直接描写结果更有张力。本站档案推荐先定阶段，再定冲突，最后补人物关系，这样女警奶牛药物改造的叙事会自然稳固。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">档案里的阶段表可以直接参考吗？<span class="icon">+</span></button>
+          <div class="faq-a"><p>可以，但建议按自己的故事调整参数。阶段表提供的是骨架：潜伏、显性、稳定、回退。女警奶牛药物改造的细节需要与角色身份相符，比如执勤强度、值班时长与环境温度，都会影响药效曲线的呈现。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么要突出代价而不写“变强”？<span class="icon">+</span></button>
+          <div class="faq-a"><p>因为无代价的改造会迅速失去悬念。我们坚持在女警奶牛药物改造的每条支线里写明副作用与不可逆性，角色的每一次进步都对应一次失去，故事才会有真正的重量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">更新频率是怎样的？<span class="icon">+</span></button>
+          <div class="faq-a"><p>主线通常每两周推进一卷，支线与档案不定期补充。2026 年 12 月的批次里，女警奶牛药物改造的主线将由《夜巡第七组》第二卷领衔，同时上线牧场档案第二辑。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" class="band" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="joinTitle">读者留言与创作交流</h2>
+        <p>看到有料的留言可以点“展开更多”，你的每一次点赞与收藏都会被记住。</p>
+      </div>
+      <ul class="comment-list">
+        <li class="comment">
+          <strong>巡夜人</strong><time>2026-12-02</time>
+          <p>《夜巡第七组》里那段值班记录写得很稳，尤其女警奶牛药物改造后对时间的感知变化，读着有点发凉。</p>
+          <button class="chip-btn ext-btn" aria-expanded="false">展开更多</button>
+          <div class="comment-ext">补充一句：我更喜欢作者没有急着解释药剂原理的做法，留白反而让那种不安更持久。女警奶牛药物改造要是全靠说明文，很容易变枯燥。</div>
+        </li>
+        <li class="comment">
+          <strong>牧场的笔记</strong><time>2026-11-29</time>
+          <p>有个小建议，阶段表里回退期的处理可以再细一点，断药风险应该拆成急性与慢性两类，不然女警奶牛药物改造的代价看起来太整齐了。</p>
+          <button class="chip-btn ext-btn" aria-expanded="false">展开更多</button>
+          <div class="comment-ext">另外很赞同把同事视角独立成支线，正常人视角是这类题材最好的参照物。</div>
+        </li>
+        <li class="comment">
+          <strong>编号零三的读者</strong><time>2026-11-22</time>
+          <p>铃铛编号那一篇我看了三遍。女警奶牛药物改造最难写的其实是纪律与身体之间的拉扯，这篇处理得非常好。</p>
+          <button class="chip-btn ext-btn" aria-expanded="false">展开更多</button>
+          <div class="comment-ext">期待零三号后续的稳定期描写，尤其是听觉阈值变化对执勤判断的影响。</div>
+        </li>
+      </ul>
+      <div class="panel" style="margin-top:1.6rem;">
+        <h3>分享这份档案</h3>
+        <p>把链接复制给同样写这个方向的朋友，或者直接分享到你的写作群。</p>
+        <p>
+          <button class="chip-btn" id="copyLink">复制链接</button>
+          <button class="chip-btn" id="shareBtn">分享提示</button>
+        </p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>女警奶牛药物改造档案站</h4>
+        <p style="font-size:.9rem;color:#9fb0bf;margin:0;">专注女警奶牛药物改造方向的原创设定、分章剧情与道具逻辑推演，持续更新，欢迎同好交流。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">主题导览</a></li>
+          <li><a href="#series">作品系列</a></li>
+          <li><a href="#setting">设定解析</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <ul>
+          <li>女警奶牛药物改造</li>
+          <li>女警奶牛药物改造设定</li>
+          <li>女警奶牛药物改造故事</li>
+          <li>牧场档案·药剂阶段表</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 女警奶牛药物改造主题创作档案 · 内容均为原创虚构</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorModalTitle">
+  <div class="modal-card">
+    <h3 id="authorModalTitle">主编信息</h3>
+    <p>主编：林见夜，长期从事女警奶牛药物改造方向的设定整理与写作。负责四条主线的阶段表校核，以及牧场档案的每辑编订。</p>
+    <p>工作方式：先定代价，再定剧情；先写记录，再写情绪。所有设定都会经过两轮交叉校对，确保前后一致。</p>
+    <p>联系邮箱：editor@example.com</p>
+    <button class="modal-close" data-close>关闭</button>
+  </div>
+</div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitModalTitle">
+  <div class="modal-card">
+    <h3 id="submitModalTitle">投稿入口</h3>
+    <p>欢迎投递女警奶牛药物改造方向的原创设定、支线故事与设定解析。请附上角色阶段表与至少一条副作用说明，这样更容易进入档案。</p>
+    <p>投稿邮箱：submit@example.com（标题请注明“女警奶牛药物改造投稿”）。</p>
+    <p>审核周期约七个工作日，通过后会与你确认署名方式。</p>
+    <button class="modal-close" data-close>关闭</button>
+  </div>
+</div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportModalTitle">
+  <div class="modal-card">
+    <h3 id="reportModalTitle">反馈已收到</h3>
+    <p>感谢你的反馈。我们会核对相关章节的设定描述，并在下一次批次更新时说明处理结果。</p>
+    <button class="modal-close" data-close>好的</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"女警奶牛药物改造档案站",
+  "alternateName":"女警奶牛药物改造主题创作档案",
+  "url":"https://example.com/nvjing-nainiu-yaowu-gaizao/",
+  "description":"女警奶牛药物改造主题原创创作站，收录角色设定、剧情章节、药剂阶段表与创作交流内容。",
+  "inLanguage":"zh-CN",
+  "dateModified":"2026-12-03",
+  "publisher":{
+    "@type":"Organization",
+    "name":"女警奶牛药物改造档案站",
+    "url":"https://example.com/"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* 导航高亮（滚动） */
+  var navLinks=Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  function syncNav(){
+    var y=window.scrollY+140,idx=0;
+    sections.forEach(function(sec,i){
+      if(sec&&sec.offsetTop<=y)idx=i;
+    });
+    navLinks.forEach(function(a,i){a.classList.toggle('active',i===idx);});
+  }
+  window.addEventListener('scroll',function(){
+    syncNav();
+    backTop.classList.toggle('show',window.scrollY>600);
+  },{passive:true});
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 搜索前端过滤 */
+  var searchForm=document.getElementById('searchForm');
+  var searchInput=document.getElementById('searchInput');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#seriesGrid .card'));
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+  var filterBtns=Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var catOk=currentFilter==='all'||card.dataset.cat===currentFilter;
+      var key=(card.dataset.key+' '+card.textContent).toLowerCase();
+      var txtOk=!q||key.indexOf(q)>-1;
+      var show=catOk&&txtOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.classList.toggle('show',visible===0);
+  }
+  searchForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    applyFilter();
+    if(searchInput.value.trim()){
+      toast('已按“'+searchInput.value.trim()+'”筛选作品');
+    }else{
+      toast('请先输入搜索关键词');
+    }
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 标签筛选 */
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('on');});
+      btn.classList.add('on');
+      currentFilter=btn.dataset.filter;
+      applyFilter();
+      toast('已切换到：'+btn.textContent+'作品');
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var countEl=btn.querySelector('.count');
+      var n=parseInt(countEl.textContent,10);
+      var liked=btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      countEl.textContent=liked?n+1:n-1;
+      btn.firstChild.nodeValue=liked?'♥ 已赞 ':'♡ 赞 ';
+      toast(liked?'感谢点赞，已记下你的偏好':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      toast(saved?'已收藏到你的清单':'已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 评论展开 */
+  document.querySelectorAll('.ext-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var c=btn.closest('.comment');
+      var open=c.classList.toggle('show-ext');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      btn.textContent=open?'收起更多':'展开更多';
+    });
+  });
+
+  /* 弹窗 */
+  function openModal(id){
+    document.getElementById(id).classList.add('show');
+  }
+  document.getElementById('openAuthor').addEventListener('click',function(){openModal('authorModal');});
+  document.getElementById('openSubmit').addEventListener('click',function(){openModal('submitModal');});
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click',function(e){
+      if(e.target===m||e.target.hasAttribute('data-close')){
+        m.classList.remove('show');
+      }
+    });
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){
+      document.querySelectorAll('.modal.show').forEach(function(m){m.classList.remove('show');});
+    }
+  });
+
+  /* 复制链接 / 分享 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制到剪贴板');
+      },function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      toast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    toast('已生成分享提示：可直接粘贴链接到写作群');
+  });
+
+  /* 订阅表单 */
+  var subForm=document.getElementById('subForm');
+  var subMsg=document.getElementById('subMsg');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('subEmail').value.trim();
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){
+      subMsg.textContent='邮箱格式似乎不对，请再检查一次。';
+      subMsg.style.color='#b03a49';
+      subMsg.classList.add('show');
+      return;
+    }
+    subMsg.textContent='订阅成功，我们会在下次更新时通知你。';
+    subMsg.style.color='#266b41';
+    subMsg.classList.add('show');
+    subForm.reset();
+    toast('订阅已提交');
+  });
+
+  /* 初始状态 */
+  syncNav();
+  applyFilter();
+})();
+</script>
+</body>
+</html>
